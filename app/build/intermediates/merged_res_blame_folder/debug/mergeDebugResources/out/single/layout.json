@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.rakshak.app-mergeDebugResources-64:/layout/fragment_complaint.xml",
+        "source": "com.rakshak.app-main-67:/layout/fragment_complaint.xml"
+    },
+    {
+        "merged": "com.rakshak.app-mergeDebugResources-64:/layout/fragment_dashboard.xml",
+        "source": "com.rakshak.app-main-67:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.rakshak.app-mergeDebugResources-64:/layout/activity_main.xml",
+        "source": "com.rakshak.app-main-67:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.rakshak.app-mergeDebugResources-64:/layout/item_fraud_report.xml",
+        "source": "com.rakshak.app-main-67:/layout/item_fraud_report.xml"
+    },
+    {
+        "merged": "com.rakshak.app-mergeDebugResources-64:/layout/item_call_log.xml",
+        "source": "com.rakshak.app-main-67:/layout/item_call_log.xml"
+    },
+    {
+        "merged": "com.rakshak.app-mergeDebugResources-64:/layout/nav_header.xml",
+        "source": "com.rakshak.app-main-67:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.rakshak.app-mergeDebugResources-64:/layout/fragment_search.xml",
+        "source": "com.rakshak.app-main-67:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "com.rakshak.app-mergeDebugResources-64:/layout/fragment_register_fraud.xml",
+        "source": "com.rakshak.app-main-67:/layout/fragment_register_fraud.xml"
+    },
+    {
+        "merged": "com.rakshak.app-mergeDebugResources-64:/layout/fragment_call_log.xml",
+        "source": "com.rakshak.app-main-67:/layout/fragment_call_log.xml"
+    }
+]

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rakshak AI</string>
+    <string name="nav_open">Open navigation drawer</string>
+    <string name="nav_close">Close navigation drawer</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_register">Register Fraud</string>
+    <string name="title_search">Search Fraud History</string>
+    <string name="title_complaint">File Complaint</string>
+    <string name="title_call_log">Call Shield</string>
+    <string name="call_alert_title">Suspicious Call Detected</string>
+    <string name="call_permission_rationale">Phone state permission is needed to detect suspicious incoming calls</string>
+</resources>

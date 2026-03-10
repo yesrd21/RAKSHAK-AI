@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_accent">#00D4FF</color>
+    <color name="color_accent_dim">#0099BB</color>
+    <color name="color_background">#0A0F18</color>
+    <color name="color_card">#1A2740</color>
+    <color name="color_card_border">#243550</color>
+    <color name="color_gradient_end">#1B3A5C</color>
+    <color name="color_gradient_start">#0D1B2A</color>
+    <color name="color_high_risk">#FF1744</color>
+    <color name="color_high_risk_dark">#B71C1C</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_primary">#0D1B2A</color>
+    <color name="color_primary_dark">#060D14</color>
+    <color name="color_primary_mid">#1B3A5C</color>
+    <color name="color_safe">#00E676</color>
+    <color name="color_safe_dark">#1B5E20</color>
+    <color name="color_surface">#111927</color>
+    <color name="color_surface_elevated">#182336</color>
+    <color name="color_suspicious">#FF6D00</color>
+    <color name="color_suspicious_dark">#E65100</color>
+    <color name="color_text_dim">#3D5A7A</color>
+    <color name="color_text_primary">#E8F4FF</color>
+    <color name="color_text_secondary">#7A9CC0</color>
+    <string name="app_name">Rakshak AI</string>
+    <string name="call_alert_title">Suspicious Call Detected</string>
+    <string name="call_permission_rationale">Phone state permission is needed to detect suspicious incoming calls</string>
+    <string name="gcm_defaultSenderId" translatable="false">436560133266</string>
+    <string name="google_api_key" translatable="false">AIzaSyDJQPbiZu-nPbozrCL1CQVDSNpA9sVDYLs</string>
+    <string name="google_app_id" translatable="false">1:436560133266:android:49b4cd9ba1b111792f3a4b</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDJQPbiZu-nPbozrCL1CQVDSNpA9sVDYLs</string>
+    <string name="google_storage_bucket" translatable="false">rakshak-final.firebasestorage.app</string>
+    <string name="nav_close">Close navigation drawer</string>
+    <string name="nav_open">Open navigation drawer</string>
+    <string name="project_id" translatable="false">rakshak-final</string>
+    <string name="title_call_log">Call Shield</string>
+    <string name="title_complaint">File Complaint</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_register">Register Fraud</string>
+    <string name="title_search">Search Fraud History</string>
+    <style name="RakshakChip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="android:textColor">@color/color_text_primary</item>
+        <item name="chipBackgroundColor">@color/color_card</item>
+        <item name="chipStrokeColor">@color/color_card_border</item>
+        <item name="chipStrokeWidth">1dp</item>
+    </style>
+    <style name="Theme.RakshakAI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorPrimaryVariant">@color/color_primary_dark</item>
+        <item name="colorOnPrimary">@color/color_on_primary</item>
+        <item name="colorSecondary">@color/color_accent</item>
+        <item name="colorOnSecondary">@color/color_primary</item>
+        <item name="android:colorBackground">@color/color_background</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="colorOnSurface">@color/color_text_primary</item>
+        <item name="android:windowBackground">@color/color_background</item>
+        <item name="android:statusBarColor">@color/color_primary_dark</item>
+        <item name="android:navigationBarColor">@color/color_primary_dark</item>
+        
+        <item name="chipStyle">@style/RakshakChip</item>
+    </style>
+</resources>

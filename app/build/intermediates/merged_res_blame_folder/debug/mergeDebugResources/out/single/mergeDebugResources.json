@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "com.rakshak.app-debug-65:/layout_activity_main.xml.flat",
+        "source": "com.rakshak.app-main-67:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/layout_fragment_dashboard.xml.flat",
+        "source": "com.rakshak.app-main-67:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.rakshak.app-main-67:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/layout_fragment_search.xml.flat",
+        "source": "com.rakshak.app-main-67:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/layout_item_fraud_report.xml.flat",
+        "source": "com.rakshak.app-main-67:/layout/item_fraud_report.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/layout_nav_header.xml.flat",
+        "source": "com.rakshak.app-main-67:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/layout_item_call_log.xml.flat",
+        "source": "com.rakshak.app-main-67:/layout/item_call_log.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.rakshak.app-main-67:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/drawable_bg_accent_badge.xml.flat",
+        "source": "com.rakshak.app-main-67:/drawable/bg_accent_badge.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/drawable_bg_card_dark.xml.flat",
+        "source": "com.rakshak.app-main-67:/drawable/bg_card_dark.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.rakshak.app-main-67:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/menu_nav_menu.xml.flat",
+        "source": "com.rakshak.app-main-67:/menu/nav_menu.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/layout_fragment_complaint.xml.flat",
+        "source": "com.rakshak.app-main-67:/layout/fragment_complaint.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.rakshak.app-main-67:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/drawable_bg_header_gradient.xml.flat",
+        "source": "com.rakshak.app-main-67:/drawable/bg_header_gradient.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/layout_fragment_register_fraud.xml.flat",
+        "source": "com.rakshak.app-main-67:/layout/fragment_register_fraud.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/layout_fragment_call_log.xml.flat",
+        "source": "com.rakshak.app-main-67:/layout/fragment_call_log.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.rakshak.app-main-67:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.rakshak.app-main-67:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.rakshak.app-main-67:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/drawable_bg_suspicious_gradient.xml.flat",
+        "source": "com.rakshak.app-main-67:/drawable/bg_suspicious_gradient.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.rakshak.app-main-67:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/drawable_bg_high_risk_gradient.xml.flat",
+        "source": "com.rakshak.app-main-67:/drawable/bg_high_risk_gradient.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/drawable_bg_safe_gradient.xml.flat",
+        "source": "com.rakshak.app-main-67:/drawable/bg_safe_gradient.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.rakshak.app-main-67:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/navigation_nav_graph.xml.flat",
+        "source": "com.rakshak.app-main-67:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.rakshak.app-debug-65:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.rakshak.app-main-67:/mipmap-xxxhdpi/ic_launcher.png"
+    }
+]
